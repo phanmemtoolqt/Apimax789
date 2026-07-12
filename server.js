@@ -14,7 +14,7 @@ app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
-const API_URL = 'https://wtxmd52.macminim6.online/v1/txmd5/sessions';
+const API_URL = 'https://taixiumd5.maksh3979madfw.com/api/md5luckydice/GetSoiCau';
 
 // ==========================================
 // ADVANCED MATH LIBRARY
